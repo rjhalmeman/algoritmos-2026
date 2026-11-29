@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>CRUD Eletrodoméstico
+   </title>
+</head>
+
+<body>
+
+   <h1>Cadastro de Eletrodoméstico</h1>
+
+   <label for="inputId">Id</label>
+   <input type="text" name="inputId" id="inputId">
+   <input type="button" value="Procure" id="btProcure" onclick="procure()" style="display:inline;">
+   <input type="button" value="Inserir" id="btInserir" onclick="inserir()" style="display:none;">
+   <input type="button" value="Alterar" id="btAlterar" onclick="alterar()" style="display:none;">
+   <input type="button" value="Excluir" id="btExcluir" onclick="excluir()" style="display:none;">
+   <br><br>
+
+   <label for="inputTipo">Tipo</label>
+   <input type="text" name="inputTipo" id="inputTipo">
+   <br>
+   <label for="inputMarca">Marca</label>
+   <input type="text" name="inputMarca" id="inputMarca">
+   <br>
+   <label for="inputVolts">Volts</label>
+   <input type="number" name="inputVolts" id="inputVolts">
+   <br>
+   <label for="inputConsumo">Consumo</label>
+   <input type="number" name="inputConsumo" id="inputConsumo">
+   <br>
+
+   <br><br>
+   <div id="divAviso" style="background-color: antiquewhite;"></div>
+   <br>
+   <input type="button" value="Salvar" id="btSalvar" onclick="salvar()" style="display:none;">
+   <input type="button" value="Cancelar" id="btCancelar" onclick="cancelarOperacao()" style="display:none;">
+   <br><br>
+   <!-- <input type="button" value="Listar" onclick="listar()">
+    <br><br> -->
+
+   <div id="outputSaida" style="background-color: rgb(220, 255, 96);">...</div>
+
+   <input type="button" value="Persistir" id="btPersisitir" onclick="prepararESalvarCSV()">
+   <input type="button" value="Recuperar" id="btRecuperar" onclick="abrirArquivoSalvoEmLocalPermanente()">
+   <script src="./Eletrodomestico.js"></script>
+   <script src="./EletrodomesticoControle.js"></script>
+</body>
+
+</html>
