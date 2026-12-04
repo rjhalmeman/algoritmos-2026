@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>CRUD HQ</title>
+</head>
+
+<body>
+
+   <h1>Cadastro de História em Quadrinhos (HQ)</h1>
+
+   <label for="inputIdHq">Id HQ</label>
+   <input type="text" name="inputIdHq" id="inputIdHq">
+   <input type="button" value="Procure" id="btProcure" onclick="procure()" style="display:inline;">
+   <input type="button" value="Inserir" id="btInserir" onclick="inserir()" style="display:none;">
+   <input type="button" value="Alterar" id="btAlterar" onclick="alterar()" style="display:none;">
+   <input type="button" value="Excluir" id="btExcluir" onclick="excluir()" style="display:none;">
+   <br><br>
+
+   <label for="inputTituloPrincipal">Título Principal</label>
+   <input type="text" name="inputTituloPrincipal" id="inputTituloPrincipal">
+   <br>
+   <label for="inputEditora">Editora</label>
+   <input type="text" name="inputEditora" id="inputEditora">
+   <br>
+   <label for="inputNumeroEdicao">Número da Edição</label>
+   <input type="number" name="inputNumeroEdicao" id="inputNumeroEdicao">
+   <br>
+   <label for="inputNotaConservacao">Nota de Conservação (1.0 a 10.0)</label>
+   <input type="number" step="0.1" min="1.0" max="10.0" name="inputNotaConservacao" id="inputNotaConservacao">
+   <br>
+   <label for="inputPrecoHq">Preço da HQ (R$)</label>
+   <input type="number" step="0.01" name="inputPrecoHq" id="inputPrecoHq">
+   <br>
+
+   <br><br>
+   <div id="divAviso" style="background-color: antiquewhite;"></div>
+   <br>
+   <input type="button" value="Salvar" id="btSalvar" onclick="salvar()" style="display:none;">
+   <input type="button" value="Cancelar" id="btCancelar" onclick="cancelarOperacao()" style="display:none;">  
+
+   <input type="text" id="inputPesquisaTitulo" placeholder="Digite o título principal...">
+   <input type="button" value="Pesquisar por Título" onclick="pesquisarPorTitulo()">
+   <input type="button" value="Filtrar Mint/Near Mint (>= 9.0)" onclick="filtrarMintNearMint()">
+   <input type="button" value="Ordenar" onclick="ordenar()">
+   <input type="button" value="Média de Conservação" onclick="calcularMediaConservacao()">
+   <input type="button" value="Listar Todas" onclick="listar()"><br><br>
+
+   <input type="button" value="Liquidação Ponta de Estoque (< 6.0)" onclick="simularLiquidacaoPontaDeEstoque()">
+   <br><br>
+
+   <input type="text" id="inputPesquisaEditora" placeholder="Digite o nome da editora...">
+   <input type="button" value="Analisar Editora" onclick="analisarEditora()">
+   <br><br>
+
+   <div id="outputSaida" style="background-color: aqua;">...</div>
+
+   <br>
+   <input type="button" value="Persistir" id="btPersistir" onclick="prepararESalvarCSV()">
+   <input type="button" value="Recuperar" id="btRecuperar" onclick="abrirArquivoSalvoEmLocalPermanente()">
+
+   <script src="./HQ.js"></script>
+   <script src="./HQControle.js"></script>
+</body>
+
+</html>
